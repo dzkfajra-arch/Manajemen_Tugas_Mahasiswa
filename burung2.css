@@ -1,0 +1,170 @@
+/* Reset umum agar tampilan konsisten di semua browser */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e5e7eb; 
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* Wrapper untuk mensimulasikan layar iPhone 12/13 (lebar ~428px) */
+.wrapper-device {
+    width: 100%;
+    max-width: 428px;
+    border: 1px solid #bdc3c7;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Container utama halaman web dengan warna krem lembut */
+.container {
+    background-color: #f5eedc; 
+    padding: 15px;
+    min-height: 100vh;
+}
+
+/* Styling Banner Kuning Emas */
+.banner {
+    background-color: #dcae3a;
+    padding: 15px 10px;
+    text-align: center;
+    border: 1px solid #b88d22;
+    margin-bottom: 15px;
+}
+
+.banner h1 {
+    color: #1a365d; 
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.banner .quote {
+    font-size: 11px;
+    color: #2c3e50;
+    line-height: 1.4;
+}
+
+.banner .author {
+    display: block;
+    margin-top: 5px;
+    font-weight: bold;
+    font-size: 11px;
+}
+
+/* Navigasi Menu */
+.navigation {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.navigation a {
+    color: #962d2d; 
+    text-decoration: underline;
+    font-weight: bold;
+    margin: 0 10px;
+    font-size: 14px;
+}
+
+/* Layout Foto Berdampingan */
+.image-gallery {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.image-gallery img {
+    width: 45%;
+    height: auto;
+    object-fit: cover;
+    border: 1px solid #ccc;
+}
+
+/* Styling Paragraf dan Teks Artikel */
+.content {
+    font-size: 13px;
+    color: #2b2b2b;
+    line-height: 1.6;
+    text-align: justify; 
+}
+
+.content p {
+    margin-bottom: 12px;
+}
+
+/* Efek Dropcap untuk Huruf 'B' Pertama */
+.dropcap {
+    font-size: 46px;
+    font-weight: bold;
+    color: #1a365d; 
+    float: left;
+    line-height: 38px;
+    padding-right: 6px;
+    margin-top: 2px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+/* Judul Profil Bagian Bawah */
+.sub-title {
+    font-size: 15px;
+    color: #1a365d;
+    margin-top: 20px;
+    font-weight: bold;
+    border-bottom: 2px solid #1a365d;
+    padding-bottom: 2px;
+    display: inline-block;
+}
+
+/* Unordered List untuk bagian Profil */
+.list-profil {
+    margin-top: 10px;
+    margin-bottom: 25px;
+    padding-left: 20px; /* Memberikan ruang untuk bullet points */
+}
+
+.list-profil li {
+    margin-bottom: 10px;
+    text-align: justify;
+}
+
+/* Judul h3 Cara Beternak */
+.section-title {
+    font-size: 16px;
+    color: #1a365d;
+    margin-top: 25px;
+    margin-bottom: 12px;
+    font-weight: bold;
+    border-bottom: 2px solid #dcae3a; /* Garis bawah kuning emas agar senada */
+    padding-bottom: 4px;
+}
+
+/* Ordered List untuk Langkah Beternak */
+.list-ternak {
+    padding-left: 20px;
+}
+
+.list-ternak li {
+    margin-bottom: 15px;
+}
+
+/* Styling Judul Langkah (h4) */
+.list-ternak h4 {
+    font-size: 14px;
+    color: #962d2d; /* Warna merah marun senada dengan link navigasi */
+    margin-bottom: 4px;
+    font-weight: bold;
+}
+
+/* Teks penjelasan di dalam list beternak */
+.list-ternak p {
+    text-align: justify;
+    font-size: 13px;
+    line-height: 1.5;
+    color: #333;
+}
